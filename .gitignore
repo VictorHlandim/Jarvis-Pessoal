@@ -1,0 +1,39 @@
+# .gitignore para o projeto SolarProject
+
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# NuGet / build outputs
+*.nupkg
+*.dll
+*.exe
+*.pdb
+publish/
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Audio / media outputs
+*.wav
+audio.wav
+*.mp3
+
+# JSON outputs and generated data (ignore by default)
+*.json
+
+# Model files and large runtimes
+Models/WhisperModels/
+*.ggml
+*.metal
+runtimes/
+
+# OS files
+.DS_Store
+Thumbs.db
